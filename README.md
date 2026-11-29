@@ -2,7 +2,7 @@
 
 Interactive Python dictionary and practical learning application by Glitchout-Co.
 
-**Version 0.6.2 — Puzzle attempts**
+**Version 0.7.0 — Multiple choice and puzzle Quick Define**
 
 A mobile-friendly static web app for learning Python at your own pace. No account or backend required.
 
@@ -14,7 +14,8 @@ A mobile-friendly static web app for learning Python at your own pace. No accoun
 - Everyday computer comparisons in 67 reference entries and 10 troubleshooting guides, with limits of each analogy and a File Explorer/Python indentation comparison. Also available in Quick Define and search.
 - Plain English / Technical explanation style: alternate wording for all 158 dictionary definitions and all 18 troubleshooting guides, including Quick Define. Defaults to Plain English; preference is saved locally. Code, error names and original technical notes stay intact.
 - Python 3.13 and 3.15 reference modes and comparison.
-- 21 puzzles (20 in Python 3.13 mode), across debugging, building functions, project challenges, output prediction, missing code, optimisation and explanations.
+- 51 puzzles (50 in Python 3.13 mode), across debugging, building functions, project challenges, output prediction, missing code, optimisation, explanations and 30 multiple-choice questions (10 per difficulty, including select-all-that-apply).
+- Quick Define in all puzzles: tap supported terms in questions or curated related terms, and return without losing the current answer or consuming attempts. Multiple-choice questions use shuffled options and no Python runtime.
 - Mixed beginner, intermediate and advanced difficulty; filter by topic, project and puzzle type or choose a random challenge.
 - Local bookmarks and progress, optional code runner, and two levels of hints. Three hint requests or three incorrect submissions fail the current attempt and reveal the reference; success also unlocks the reference. The counters are independent and persist locally. Reset answer retains counters; Retry puzzle starts a new attempt after completion or failure. Explanation puzzles use honest self-review, not automatic grading. Empty submissions and runtime/inconclusive failures do not consume attempts. Previous completions remain recorded.
 - Glitchout-Co charcoal/blue design, system/dark/light theme selection, responsive navigation and learning overview.

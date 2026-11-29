@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0 — Multiple choice and puzzle Quick Define
+
+- Added 30 questions (10 per difficulty) with four shuffled options, single-answer and select-all-that-apply support, two hints and explanations. All 21 previous puzzles retain their original order and progress keys.
+- Integrated existing Quick Define into all 51 puzzles: inline question links and curated related terms, with Plain English/Technical wording and no attempt penalty.
+- New questions use the existing three-hint/three-incorrect-attempt rules without the Python runtime. Updated offline cache.
+
 ## 0.6.2 — Puzzle attempts
 
 - Locked reference solutions until success or failure; the third hint request or third incorrect answer fails the current attempt and automatically reveals the reference.
