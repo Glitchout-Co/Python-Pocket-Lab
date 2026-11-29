@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.2 — Puzzle attempts
+
+- Locked reference solutions until success or failure; the third hint request or third incorrect answer fails the current attempt and automatically reveals the reference.
+- Added two distinct guidance levels, independent counters, persistent latest-attempt status and retry controls. Resetting an active answer does not reset counters; past completions remain recorded.
+- Explanation puzzles use non-answer-revealing self-review criteria. Empty answers, runtime-loading failures and stopped/timed-out executions do not consume attempts.
+- Updated offline cache; existing puzzle content, dictionary and progress keys preserved.
+
 ## 0.6.1 — Manual refresh
 
 - Header emblem now acts as an accessible refresh button with a visible hint and status message.

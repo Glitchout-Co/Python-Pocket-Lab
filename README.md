@@ -2,7 +2,7 @@
 
 Interactive Python dictionary and practical learning application by Glitchout-Co.
 
-**Version 0.6.1 — Manual refresh**
+**Version 0.6.2 — Puzzle attempts**
 
 A mobile-friendly static web app for learning Python at your own pace. No account or backend required.
 
@@ -16,7 +16,7 @@ A mobile-friendly static web app for learning Python at your own pace. No accoun
 - Python 3.13 and 3.15 reference modes and comparison.
 - 21 puzzles (20 in Python 3.13 mode), across debugging, building functions, project challenges, output prediction, missing code, optimisation and explanations.
 - Mixed beginner, intermediate and advanced difficulty; filter by topic, project and puzzle type or choose a random challenge.
-- Local bookmarks and progress, optional code runner, hints and reference solutions.
+- Local bookmarks and progress, optional code runner, and two levels of hints. Three hint requests or three incorrect submissions fail the current attempt and reveal the reference; success also unlocks the reference. The counters are independent and persist locally. Reset answer retains counters; Retry puzzle starts a new attempt after completion or failure. Explanation puzzles use honest self-review, not automatic grading. Empty submissions and runtime/inconclusive failures do not consume attempts. Previous completions remain recorded.
 - Glitchout-Co charcoal/blue design, system/dark/light theme selection, responsive navigation and learning overview.
 - One-second stepped cyan/magenta distortion with displaced horizontal fragments on button and expandable-card activation; respects system reduced-motion settings.
 
