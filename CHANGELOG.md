@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.1 — Python runtime compatibility
+
+- Replaced the unsupported classic worker with a same-origin module worker using Pyodide 314.0.8's ES module entry point. Applies to all code puzzles and the Code lab.
+- Runtime and JavaScript failures do not consume puzzle attempts; failed runtime workers are recreated on retry. Improved troubleshooting feedback.
+- All 14 reference solutions and three executable typed predictions passed local Python checks. Puzzle data, progress and bookmarks unchanged. Updated offline cache.
+
 ## 0.7.0 — Multiple choice and puzzle Quick Define
 
 - Added 30 questions (10 per difficulty) with four shuffled options, single-answer and select-all-that-apply support, two hints and explanations. All 21 previous puzzles retain their original order and progress keys.
