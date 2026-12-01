@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.3 — Code editor
+
+- Added a lightweight VS Code-inspired native editor to Code Lab and code puzzles: line numbers, current line and column, four-space indentation, auto-indent on Enter after block headers, indentation-aware Backspace, Tab/Shift+Tab and mobile indent/outdent buttons.
+- Preserves ordinary inputs for predictions/explanations and hides the editor for multiple choice. Respects failed/completed puzzle read-only state. Dictionary and troubleshooting examples update the gutter when loaded.
+- No new dependencies or changes to puzzle data, execution or progress. Updated offline cache.
+
 ## 0.7.2 — Puzzle retry cooldown
 
 - New failed attempts receive a fixed 30-minute per-puzzle retry lockout, saved as an absolute expiry timestamp. Reference solutions and other puzzles remain available.
