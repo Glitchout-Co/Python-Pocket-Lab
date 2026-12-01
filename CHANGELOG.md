@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.2 — Puzzle retry cooldown
+
+- New failed attempts receive a fixed 30-minute per-puzzle retry lockout, saved as an absolute expiry timestamp. Reference solutions and other puzzles remain available.
+- Added live countdown, retry control guard and cooldown labels in the puzzle list. Random challenges skip locked puzzles. Expiry enables retry without resetting the failed attempt until the learner explicitly retries.
+- Existing failures without an expiry remain retryable; existing progress, questions and runtime unchanged. Updated offline cache.
+
 ## 0.7.1 — Python runtime compatibility
 
 - Replaced the unsupported classic worker with a same-origin module worker using Pyodide 314.0.8's ES module entry point. Applies to all code puzzles and the Code lab.

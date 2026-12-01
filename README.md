@@ -2,7 +2,7 @@
 
 Interactive Python dictionary and practical learning application by Glitchout-Co.
 
-**Version 0.7.1 — Python runtime compatibility**
+**Version 0.7.2 — Puzzle retry cooldown**
 
 A mobile-friendly static web app for learning Python at your own pace. No account or backend required.
 
@@ -17,7 +17,7 @@ A mobile-friendly static web app for learning Python at your own pace. No accoun
 - 51 puzzles (50 in Python 3.13 mode), across debugging, building functions, project challenges, output prediction, missing code, optimisation, explanations and 30 multiple-choice questions (10 per difficulty, including select-all-that-apply).
 - Quick Define in all puzzles: tap supported terms in questions or curated related terms, and return without losing the current answer or consuming attempts. Multiple-choice questions use shuffled options and no Python runtime.
 - Mixed beginner, intermediate and advanced difficulty; filter by topic, project and puzzle type or choose a random challenge.
-- Local bookmarks and progress, optional code runner, and two levels of hints. Three hint requests or three incorrect submissions fail the current attempt and reveal the reference; success also unlocks the reference. The counters are independent and persist locally. Reset answer retains counters; Retry puzzle starts a new attempt after completion or failure. Explanation puzzles use honest self-review, not automatic grading. Empty submissions and runtime/inconclusive failures do not consume attempts. Previous completions remain recorded.
+- Local bookmarks and progress, optional code runner, and two levels of hints. Three hint requests or three incorrect submissions fail the current attempt and reveal the reference; success also unlocks the reference. The counters are independent and persist locally. Reset answer retains counters; Retry puzzle starts a new attempt immediately after completion, or after a fixed 30-minute per-puzzle cooldown following failure. Cooldowns persist locally across refreshes and app closures; reference review and other puzzles remain available. Failed attempts recorded before this update have no retrospective cooldown. This is a learning safeguard, not a tamper-proof system. Explanation puzzles use honest self-review, not automatic grading. Empty submissions and runtime/inconclusive failures do not consume attempts. Previous completions remain recorded.
 - Glitchout-Co charcoal/blue design, system/dark/light theme selection, responsive navigation and learning overview.
 - One-second stepped cyan/magenta distortion with displaced horizontal fragments on button and expandable-card activation; respects system reduced-motion settings.
 
