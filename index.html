@@ -301,20 +301,43 @@ document.addEventListener('animationend',event=>{
 const EDITOR_TAB_SIZE=4;
 function editorLineStart(value,pos){return pos===0?0:value.lastIndexOf('\n',pos-1)+1}
 function editorWidth(text){let n=0;for(const ch of text)n+=ch==='\t'?EDITOR_TAB_SIZE-n%EDITOR_TAB_SIZE:1;return n}
-function editorBlockHeader(line){
- let quote='',escaped=false,code='';
- for(const ch of line){
-  if(quote){if(escaped){escaped=false;continue}if(ch==='\\'){escaped=true;continue}if(ch===quote)quote='';continue}
-  if(ch==='#')break;
-  if(ch==="'"||ch==='"'){quote=ch;code+='x';continue}
+// Find the start of the Python statement ending at the caret. Newlines inside
+// brackets, strings, or an explicit continuation do not start a new statement.
+function editorHeaderIndent(value,end){
+ const closing={'(':')','[':']','{':'}'},stack=[];
+ let code='',quote='',comment=false,invalid=false;
+ for(let i=0;i<end;i++){
+  const ch=value[i];
+  if(quote){
+   if(ch==='\\'){i++;continue}
+   if(value.startsWith(quote,i)&&i+quote.length<=end){i+=quote.length-1;quote='';continue}
+   if(ch!=='\n'||quote.length===3)continue;
+   quote='';invalid=true;
+  }
+  if(ch==='\n'){
+   comment=false;
+   if(!stack.length){code='';invalid=false}
+   else code+=' ';
+   continue;
+  }
+  if(comment)continue;
+  if(ch==='#'){comment=true;continue}
+  if(ch==="'"||ch==='"'){
+   quote=i+3<=end&&value.startsWith(ch.repeat(3),i)?ch.repeat(3):ch;
+   i+=quote.length-1;code+='x';continue;
+  }
+  if(ch==='\\'&&value[i+1]==='\n'&&i+1<end){i++;code+=' ';continue}
+  if(closing[ch])stack.push(closing[ch]);
+  else if(/[)\]}]/.test(ch)&&stack.pop()!==ch)invalid=true;
   code+=ch;
  }
- return !quote&&/^\s*(?:(?:async\s+)?(?:def|for|with)|class|if|elif|else|while|try|except|finally|match|case)\b/.test(code)&&/:\s*$/.test(code);
+ if(quote||invalid||stack.length||!/^\s*(?:(?:async\s+)?(?:def|for|with)|class|if|elif|else|while|try|except|finally|match|case)\b/.test(code)||!/:\s*$/.test(code))return null;
+ return code.match(/^[ \t]*/)[0];
 }
 function editorNewline(value,start,end){
  const prefix=value.slice(editorLineStart(value,start),start),indent=prefix.match(/^[ \t]*/)[0];
- const extra=editorBlockHeader(prefix)?' '.repeat(EDITOR_TAB_SIZE):'';
- const text='\n'+indent+extra;
+ const headerIndent=/:\s*(?:#.*)?$/.test(prefix)?editorHeaderIndent(value,start):null;
+ const text='\n'+(headerIndent===null?indent:headerIndent+' '.repeat(EDITOR_TAB_SIZE));
  return {from:start,to:end,text,start:start+text.length,end:start+text.length};
 }
 function editorIndent(value,start,end,outdent=false){
