@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.4 — Indentation help
+
+- Added an on-demand **Why this indent?** card in Code Lab. It explains the cursor line, including block boundaries, missing colons, and continued statements. It does not edit code or appear in puzzles.
+- Updated offline cache.
+
 ## 0.7.3 — Code editor
 
 - Added a lightweight VS Code-inspired native editor to Code Lab and code puzzles: line numbers, current line and column, four-space indentation, auto-indent on Enter after block headers, indentation-aware Backspace, Tab/Shift+Tab and mobile indent/outdent buttons.
