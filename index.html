@@ -126,6 +126,7 @@ button.glitch-press::before,summary.glitch-press::before {
 .editor-toolbar{border-bottom:1px solid var(--line)}.editor-footer{border-top:1px solid var(--line);justify-content:space-between}
 .editor-language{font:700 11px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.09em;color:var(--accent);margin-right:auto}
 .editor-toolbar .editor-action{min-height:36px;padding:5px 10px;font-size:13px;border-radius:6px;min-width:0}
+.editor-toolbar .indent-help-button{min-height:44px}.editor-indent-help{padding:9px 12px;background:var(--surface);border-bottom:1px solid var(--line);font-size:13px}.editor-indent-help strong{color:var(--accent)}.editor-indent-help p{margin:4px 0 0}
 .editor-body{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch;min-width:0}
 .editor-gutter{overflow:hidden;position:relative;min-width:37px;padding:12px 8px 12px 6px;border-right:1px solid var(--line);background:var(--surface);color:var(--muted);font:16px/26px ui-monospace,SFMono-Regular,Consolas,monospace;text-align:right;user-select:none}
 .editor-numbers{will-change:transform}.editor-numbers>div{height:26px}.editor-numbers .current{color:var(--accent);font-weight:750}
@@ -137,7 +138,7 @@ button.glitch-press::before,summary.glitch-press::before {
 .editor-shell:not([data-mode=code]) textarea.code{white-space:pre-wrap;overflow-wrap:break-word}
 .editor-shell textarea.plain-answer{font-family:inherit}
 @media(max-width:420px){.editor-footer{font-size:11px}.editor-gutter{min-width:32px;padding-right:6px;padding-left:4px}.editor-toolbar .editor-action{min-height:44px}}
-</style></head><body><header><div class="header-inner"><div class="brandline"><div class="brand"><button class="brand-mark" id="refreshApp" type="button" aria-label="Refresh Pocket Lab and check for updates" title="Refresh Pocket Lab"><img src="./assets/glitchout-co.webp" alt="" width="64" height="64"></button><div><div class="wordmark">GLITCH<span>OUT</span> CO.</div><div class="brand-sub">LEARNING SYSTEMS / 01</div><div class="refresh-hint">Tap logo to refresh</div></div></div><button id="themeToggle" class="theme-button" type="button" aria-label="Colour theme: system. Change theme.">◐ System</button></div><div class="hero"><div><div class="eyebrow">Developer toolkit</div><h1>Python Pocket Lab</h1><p>Look it up. Understand it. Put it to work.</p></div><span class="version-chip">V.0.7.3</span></div><p id="refreshStatus" class="refresh-status" role="status" hidden></p></div></header><main><div class="overview" aria-label="Your learning overview"><div class="stat"><strong id="statTerms">—</strong><small>Reference entries</small></div><div class="stat"><strong id="statDone">—</strong><small>Puzzles completed</small></div><div class="stat"><strong id="statSaved">—</strong><small>Bookmarks</small></div></div><div class="panel version-panel"><label for="version">Reference version</label><select id="version"><option value="3.13">Python 3.13</option><option value="3.15">Python 3.15</option><option value="compare">Compare both versions</option></select><p class="muted" id="vnote"></p></div><div class="panel explanation-panel"><label for="explanationMode">Explanation style</label><select id="explanationMode"><option value="plain">Plain English</option><option value="technical">Technical</option></select><p class="muted" id="explanationNote">Choose how definitions and troubleshooting explanations are worded.</p></div><nav class="nav" aria-label="Sections"><button data-tab="dictionary" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6a8 8 0 0 0-8-2v15a8 8 0 0 1 8 2 8 8 0 0 1 8-2V4a8 8 0 0 0-8 2v15"/></svg> Dictionary</button><button data-tab="practice" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h5V5a2 2 0 0 1 4 0v2h5v5h2a2 2 0 0 1 0 4h-2v5H4V7Z"/></svg> Puzzles</button><button data-tab="playground" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3m6 0h4"/></svg> Code lab</button><button data-tab="troubleshooting" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="13" rx="4"/><path d="M10 3h4m-2 0v4m0 4v9M4 10h3m10 0h3M4 15h3m10 0h3"/></svg> Troubleshoot</button></nav>
+</style></head><body><header><div class="header-inner"><div class="brandline"><div class="brand"><button class="brand-mark" id="refreshApp" type="button" aria-label="Refresh Pocket Lab and check for updates" title="Refresh Pocket Lab"><img src="./assets/glitchout-co.webp" alt="" width="64" height="64"></button><div><div class="wordmark">GLITCH<span>OUT</span> CO.</div><div class="brand-sub">LEARNING SYSTEMS / 01</div><div class="refresh-hint">Tap logo to refresh</div></div></div><button id="themeToggle" class="theme-button" type="button" aria-label="Colour theme: system. Change theme.">◐ System</button></div><div class="hero"><div><div class="eyebrow">Developer toolkit</div><h1>Python Pocket Lab</h1><p>Look it up. Understand it. Put it to work.</p></div><span class="version-chip">V.0.7.4</span></div><p id="refreshStatus" class="refresh-status" role="status" hidden></p></div></header><main><div class="overview" aria-label="Your learning overview"><div class="stat"><strong id="statTerms">—</strong><small>Reference entries</small></div><div class="stat"><strong id="statDone">—</strong><small>Puzzles completed</small></div><div class="stat"><strong id="statSaved">—</strong><small>Bookmarks</small></div></div><div class="panel version-panel"><label for="version">Reference version</label><select id="version"><option value="3.13">Python 3.13</option><option value="3.15">Python 3.15</option><option value="compare">Compare both versions</option></select><p class="muted" id="vnote"></p></div><div class="panel explanation-panel"><label for="explanationMode">Explanation style</label><select id="explanationMode"><option value="plain">Plain English</option><option value="technical">Technical</option></select><p class="muted" id="explanationNote">Choose how definitions and troubleshooting explanations are worded.</p></div><nav class="nav" aria-label="Sections"><button data-tab="dictionary" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6a8 8 0 0 0-8-2v15a8 8 0 0 1 8 2 8 8 0 0 1 8-2V4a8 8 0 0 0-8 2v15"/></svg> Dictionary</button><button data-tab="practice" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h5V5a2 2 0 0 1 4 0v2h5v5h2a2 2 0 0 1 0 4h-2v5H4V7Z"/></svg> Puzzles</button><button data-tab="playground" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3m6 0h4"/></svg> Code lab</button><button data-tab="troubleshooting" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="13" rx="4"/><path d="M10 3h4m-2 0v4m0 4v9M4 10h3m10 0h3M4 15h3m10 0h3"/></svg> Troubleshoot</button></nav>
 <section id="dictionary"><h2>Find a Python term</h2><p class="section-intro">Search the language, understand the concept, then try it yourself. Tap underlined terms to open Quick Define.</p><div class="filters"><div class="wide"><label for="search">Search a keyword, abbreviation or meaning</label><div class="search-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="e.g. sqrt, square root, kwargs" autocomplete="off"></div></div><div><label for="kind">Entry type</label><select id="kind"><option value="">All entries</option><option>Keyword</option><option>Soft keyword</option><option>Built-in</option><option>Module function</option><option>Method</option><option>Module</option><option>Naming convention</option><option>Abbreviation</option><option>Concept</option><option>Other concept</option></select></div><div><label for="category">Category</label><select id="category"><option value="">All topics</option></select></div><label class="check wide"><input type="checkbox" id="savedOnly"> Bookmarked only</label></div><p id="count" class="muted" aria-live="polite"></p><div id="terms"></div></section>
 <section id="practice" hidden><h2>Project-based puzzles</h2><p class="section-intro">Pick a challenge, or discover something unexpected.</p><div class="panel progress-card"><div class="progress-line"><strong>Your progress</strong><p class="muted" id="progress" aria-live="polite"></p></div><div class="progress-track" id="progressTrack" role="progressbar" aria-label="Puzzles completed" aria-valuemin="0" aria-valuemax="51" aria-valuenow="0"><span class="progress-fill" id="progressFill"></span></div></div><div class="panel"><div class="puzzle-filters"><div><label for="level">Difficulty</label><select id="level"><option value="">Mixed (all difficulties)</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div><div><label for="puzzlekind">Puzzle type</label><select id="puzzlekind"><option value="">All puzzle types</option></select></div><div><label for="puzzletheme">Project</label><select id="puzzletheme"><option value="">All projects</option></select></div></div><div class="actions"><button id="randomPuzzle">✦ Surprise me</button></div><p id="filteredcount" class="muted"></p><div class="puzzlelist" id="puzzlelist"></div></div><div id="challenge" class="panel" hidden><div id="pmeta" class="muted"></div><h2 id="ptitle"></h2><p id="ptask"></p><pre id="promptcode" hidden></pre><div id="puzzleTerms" class="quick-related" hidden></div><fieldset id="choices" hidden><legend id="choiceLegend">Select an answer</legend><div id="choiceOptions"></div></fieldset><label for="answer" id="answerlabel">Your code</label><textarea id="answer" class="code" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea><p class="codehint" id="answerhelp"></p><div class="actions"><button id="check" class="primary">Check answer</button><button id="hint">Hint</button><button id="reset">Reset answer</button></div><p id="attemptStatus" class="codehint" aria-live="polite"></p><div id="cooldownNotice" class="cooldown-notice" hidden><strong id="cooldownLabel">Retry cooldown</strong><p id="cooldownTime" role="timer" aria-live="off"></p><p class="muted">Review the reference solution or try another puzzle while you wait.</p></div><div id="presult" class="result" role="status"></div><details id="solutionbox" hidden><summary>Reference solution</summary><pre id="solution"></pre></details><div id="review" hidden></div></div></section>
 <section id="playground" hidden><h2>Python code lab</h2><p class="section-intro">Experiment freely. Break things, learn why, and try again.</p><div class="panel"><p>Try your own snippets or send an example here from the dictionary.</p><p class="muted">The optional live runner uses Pyodide (Python 3.14) in your browser, not the selected reference version. Internet is needed to load it. The actual runtime version is displayed when it starts. Python 3.15-only syntax is reference-only here. No input() prompts or desktop GUI libraries.</p><label for="labcode">Your Python code</label><textarea id="labcode" class="code" spellcheck="false" autocapitalize="off" autocorrect="off">team = ["Greninja", "Espeon"]
@@ -376,6 +377,87 @@ function editorBackspace(value,start,end){
  const count=prefix.endsWith('\t')?1:Math.min((prefix.match(/ *$/)||[''])[0].length,editorWidth(prefix)%EDITOR_TAB_SIZE||EDITOR_TAB_SIZE);
  return count>0?{from:start-count,to:start,text:'',start:start-count,end:start-count}:null;
 }
+// Read-only guidance for the active Code Lab line, including unfinished code.
+// Track logical statements so colons in strings, comments and brackets don't open blocks.
+function editorIndentHint(value,caret){
+ const lines=value.slice(0,value.indexOf('\n',caret)===-1?value.length:value.indexOf('\n',caret)).split('\n');
+ const current=lines.length-1, blocks=[], stack=[], closers={'(':')','[':']','{':'}'};
+ let quote='',continued=false,code='',width=0,pending=null,previous=null,unknown=false;
+ const result=(title,message)=>({line:current+1,title,message});
+ for(let row=0;row<=current;row++){
+  const raw=lines[row],padding=raw.match(/^[ \t]*/)[0],blank=/^\s*(?:#.*)?$/.test(raw);
+  const inString=!!quote, inContinuation=!!stack.length||continued;
+  if(row===current&&inString)return result('Inside a string','These spaces are part of the string, not a new Python block.');
+  if(row===current&&inContinuation)return result('Continued statement','This line continues the statement above. Its spacing doesn’t open a block. If it finishes a block header, the body starts on the next line.');
+  if(!inString&&!inContinuation){
+   if(blank&&row!==current)continue;
+   width=editorWidth(padding);code='';
+  }
+  let invalid=false;
+  continued=false;
+  for(let i=0;i<raw.length;i++){
+   const char=raw[i];
+   if(quote){
+    if(char==='\\'){if(i===raw.length-1)continued=true;i++;continue}
+    if(raw.startsWith(quote,i)){i+=quote.length-1;quote=''}
+    continue;
+   }
+   if(char==='#')break;
+   if(char==='"'||char==="'"){
+    quote=raw.startsWith(char.repeat(3),i)?char.repeat(3):char;
+    code+='@';i+=quote.length-1;continue;
+   }
+   if(char==='\\'&&i===raw.length-1){continued=true;continue}
+   if(closers[char])stack.push(closers[char]);
+   else if(/[)\]}]/.test(char)&&stack.pop()!==char)invalid=true;
+   code+=stack.length?' ':char;
+  }
+  if(quote.length===1&&!continued){quote='';invalid=true}
+  if(quote||stack.length||continued){code+=' ';continue}
+
+  const statement=code.trim();
+  let keyword=statement.match(/^(?:(?:async\s+)?(?:def|for|with)|class|if|elif|else|while|try|except|finally)\b|^(?:match|case)(?=\s+[^:\s=])/u)?.[0];
+  if((keyword==='match'||keyword==='case')&&(!/:$/.test(statement)||statement.includes('=')))keyword=undefined;
+  const name=/^(?:async\s+)?(?:def|class)\s+([\p{L}_][\p{L}\p{M}\p{N}_]*)/u.exec(statement)?.[1];
+  const label=name?'“'+name+'”':'the “'+keyword+'” block';
+  const typo=keyword&&/;$/.test(statement)&&!statement.includes(':');
+  const missing=keyword&&!statement.includes(':')&&!typo;
+  const opens=keyword&&/:$/.test(statement)&&!invalid;
+  if(row===current){
+   if(invalid)return result('Check this line','A bracket or quote may be unfinished. Check it before deciding where this line belongs.');
+   if(typo||(blank&&previous?.typo)){
+    const word=typo?keyword:previous.keyword;
+    return result('No new block yet','The “'+word+'” '+(typo?'line':'above')+' ends in “;”, not “:”. A colon opens the block. Indent the lines that belong inside it.');
+   }
+   if(missing||(blank&&previous?.missing)){
+    const word=missing?keyword:previous.keyword;
+    return result('Check for a colon','The “'+word+'” header needs a “:” before it can start a block.');
+   }
+   if(padding.includes('\t'))return result('Check for tabs','This line uses a tab. Compare it with the surrounding lines; Python can reject mixed tabs and spaces.');
+   if(pending){
+    if(width<=pending.width)return result('A block starts here','Indent one level (usually 4 spaces) from the “'+pending.keyword+'” header if this is the first line of its body.');
+    if(!opens&&!unknown)return result('Inside '+pending.label,blank?'Keep this indentation if your next instruction belongs to this block.':'This line is indented under the “'+pending.keyword+'” header, so it belongs to that block.');
+   }
+   const active=blocks.filter(b=>width>b.width),inner=active.at(-1),outer=active.length<blocks.length?blocks.at(-1):null;
+   if(opens&&!unknown)return result('This header opens a block','Indent the lines that belong to this “'+keyword+'” one level deeper.');
+   if(blank)return result('Blank line','Python doesn’t use blank lines or comments to start or end a block. Indent the next line based on where it belongs.');
+   if(unknown)return result('Check the earlier lines','An unfinished statement or unexpected indent above makes it hard to tell where this line belongs.');
+   if(width!==(inner?.bodyWidth??0))return result('Check the alignment','Line this up with the other statements in the same block. Indent further only when you enter a new block.');
+   if(inner||outer)return result(inner?'Inside '+inner.label:'At the top level',inner?'This line belongs to '+inner.label+(outer?', but is outside '+outer.label+'.':'.'):'This line is outside '+outer.label+' and back at the top level.');
+   return result('At the top level','This line is not inside a block. Indent only if the line belongs to a block opened above.');
+  }
+  if(blank)continue;
+  if(pending){
+   if(width>pending.width)blocks.push({...pending,bodyWidth:width});
+   else unknown=true;
+  }
+  while(blocks.length&&width<=blocks.at(-1).width)blocks.pop();
+  if(width!==(blocks.at(-1)?.bodyWidth??0)||invalid||typo||missing||padding.includes('\t'))unknown=true;
+  pending=opens?{width,label,keyword}:null;
+  previous={keyword,typo,missing};
+ }
+ return result('Continued statement','Finish the open bracket, string or continuation before checking the block.');
+}
 const codeEditors=new Map();
 function createCodeEditor(id){
  const input=$(id),shell=el('div',undefined,'editor-shell'),bar=el('div',undefined,'editor-toolbar'),body=el('div',undefined,'editor-body'),gutter=el('div',undefined,'editor-gutter'),numbers=el('div',undefined,'editor-numbers'),footer=el('div',undefined,'editor-footer'),position=el('span','Ln 1, Col 1'),help=el('span','Tab / Shift+Tab · Esc, then Tab to leave');
@@ -387,8 +469,34 @@ function createCodeEditor(id){
  input.before(shell);shell.append(bar,body,footer);body.append(gutter,input);
  const state={input,shell,bar,body,gutter,numbers,footer,position,indent,outdent,mode:'code',count:0,active:0,escapeTab:false};
  codeEditors.set(id,state);
+ if(id==='labcode'){
+  const why=el('button','Why this indent?','editor-action indent-help-button');
+  const card=el('div',undefined,'editor-indent-help');
+  const heading=el('strong'),detail=el('p');
+  why.type='button';why.setAttribute('aria-controls','lab-indent-help');why.setAttribute('aria-expanded','false');
+  card.id='lab-indent-help';card.hidden=true;
+  card.setAttribute('role','status');card.append(heading,detail);
+  bar.append(why);shell.insertBefore(card,body);
+  let source=null,lineStart=null;
+  function closeHint(){card.hidden=true;why.setAttribute('aria-expanded','false');source=null;lineStart=null}
+  why.addEventListener('mousedown',e=>e.preventDefault());
+  why.addEventListener('click',()=>{
+   if(!card.hidden){closeHint();return}
+   source=input.value;
+   const caret=input.selectionStart??0;
+   lineStart=editorLineStart(source,caret);
+   const hint=editorIndentHint(source,caret);
+   card.hidden=false;
+   heading.textContent='Line '+hint.line+' · '+hint.title;
+   detail.textContent=hint.message;
+   why.setAttribute('aria-expanded','true');
+  });
+  input.addEventListener('input',closeHint);
+  state.checkHint=()=>{if(source!==null&&(source!==input.value||lineStart!==editorLineStart(input.value,input.selectionStart??0)))closeHint()};
+ }
  function syncScroll(){numbers.style.transform='translateY('+(-input.scrollTop)+'px)'}
  function sync(){
+  state.checkHint?.();
   if(state.mode!=='code')return;
   const lineCount=input.value.split('\n').length,caret=input.selectionStart??0;
   const line=input.value.slice(0,caret).split('\n').length,col=editorWidth(input.value.slice(editorLineStart(input.value,caret),caret))+1;
