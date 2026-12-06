@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.5 — Code Lab drafts
+
+- Added one manually saved local draft in Code Lab with a last-saved timestamp. Replacing a draft or loading over unsaved edits asks first. Drafts are never loaded automatically or synced.
+- Updated offline cache and README. Puzzle data and progress are unchanged.
+
 ## 0.7.4 — Indentation help
 
 - Added an on-demand **Why this indent?** card in Code Lab. It explains the cursor line, including block boundaries, missing colons, and continued statements. It does not edit code or appear in puzzles.

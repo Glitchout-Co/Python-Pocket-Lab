@@ -2,7 +2,7 @@
 
 Interactive Python dictionary and practical learning application by Glitchout-Co.
 
-**Version 0.7.3 — Code editor**
+**Version 0.7.5 — Code Lab drafts**
 
 A mobile-friendly static web app for learning Python at your own pace. No account or backend required.
 
@@ -19,6 +19,7 @@ A mobile-friendly static web app for learning Python at your own pace. No accoun
 - Mixed beginner, intermediate and advanced difficulty; filter by topic, project and puzzle type or choose a random challenge.
 - Local bookmarks and progress, optional code runner, and two levels of hints. Three hint requests or three incorrect submissions fail the current attempt and reveal the reference; success also unlocks the reference. The counters are independent and persist locally. Reset answer retains counters; Retry puzzle starts a new attempt immediately after completion, or after a fixed 30-minute per-puzzle cooldown following failure. Cooldowns persist locally across refreshes and app closures; reference review and other puzzles remain available. Failed attempts recorded before this update have no retrospective cooldown. This is a learning safeguard, not a tamper-proof system. Explanation puzzles use honest self-review, not automatic grading. Empty submissions and runtime/inconclusive failures do not consume attempts. Previous completions remain recorded.
 - Native code editor for code puzzles and Code Lab: scroll-synchronised line numbers, current line and column, four-space Tab/Shift+Tab and touch indent/outdent controls, automatic indentation after Python block headers and indentation-aware Backspace. Escape then Tab exits the editor. Text predictions and explanations retain ordinary input. No added dependencies.
+- Code Lab has a **Why this indent?** helper and one manual draft slot. Use **Save Draft** before leaving or refreshing and **Load Draft** to restore it. Drafts stay in the same browser or installed web app, do not sync, and are not part of puzzle progress.
 - Glitchout-Co charcoal/blue design, system/dark/light theme selection, responsive navigation and learning overview.
 - One-second stepped cyan/magenta distortion with displaced horizontal fragments on button and expandable-card activation; respects system reduced-motion settings.
 
