@@ -1,5 +1,5 @@
-const CACHE='python-pocket-lab-v0.7.6-app-icon';
-const FILES=['./','./index.html','./python-worker.mjs?v=071','./manifest.webmanifest','./manifest.webmanifest?v=076','./assets/pocket-lab-icon-v076-180.png','./assets/pocket-lab-icon-v076-192.png','./assets/pocket-lab-icon-v076-512.png','./assets/glitchout-co.webp'];
+const CACHE='python-pocket-lab-v0.7.7-header-icon';
+const FILES=['./','./index.html','./python-worker.mjs?v=071','./manifest.webmanifest','./manifest.webmanifest?v=076','./assets/pocket-lab-icon-v076-180.png','./assets/pocket-lab-icon-v076-192.png','./assets/pocket-lab-icon-v076-512.png'];
 self.addEventListener('install', e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate', e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('python-pocket-lab-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 async function refreshNavigation(request){
